@@ -17,7 +17,7 @@ public class CFPaymentGatewayPlugin: CAPPlugin, CAPBridgedPlugin, CFResponseDele
         CAPPluginMethod(name: "doSubscriptionPayment", returnType: CAPPluginReturnPromise)
     ]
     private var environment: CFENVIRONMENT = .SANDBOX
-    private let versionNumber = "0.1.0"
+    private let versionNumber = "0.1.1"
     private var currentPaymentCall: CAPPluginCall?
 
     @objc func doWebCheckoutPayment(_ call: CAPPluginCall) {
